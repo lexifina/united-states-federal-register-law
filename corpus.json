@@ -1,0 +1,14 @@
+{
+  "corpus": "us/federal/federal-register",
+  "path": "united-states/federal/federal-register",
+  "name": "The Federal Register: final rules and presidential documents",
+  "label": "The Federal Register",
+  "language": "en",
+  "coverage": "128,452 dated versions of 128,422 files from 1955-03-13 to 2026-12-01: register 119,255 files, 1955-2026; executive orders 9,167 files",
+  "history": "in-force",
+  "history_from": "1955-03-13",
+  "record_to": "2026-12-01",
+  "checked_on": "2026-12-01",
+  "in_force_trailer": "In-force",
+  "record_note": "Built by Lexifina's US acquisition run of 2026-11-30 to 2026-12-01: one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)')."
+}
